@@ -22,6 +22,8 @@ IPFS is an open-source project that encourages the development of multiple imple
 
 Check out the list of [IPFS implementations](https://docs.ipfs.tech/concepts/ipfs-implementations/#popular-or-actively-maintained) in the IPFS docs.
 
+- [c-ipfs](https://github.com/RandyMcMillan/c-ipfs) - C implementation with a daemon, CLI, and Kubo-compatible HTTP API.
+
 ## Apps
 
 - [Agregore](https://github.com/AgregoreWeb/agregore-browser) - A minimal web browser for the distributed web. Supports downloading/uploading data from IPFS using the browser's `fetch()` API
