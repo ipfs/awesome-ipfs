@@ -104,6 +104,7 @@ A list of web browsers with IPFS integrations
 - [VIPFS](https://github.com/Ideea-inc/vipfs) - Publish your Vue apps easily to IPFS.
 - [wbipfs](https://github.com/wabarc/wbipfs) - A command-line tool and Go package interface for wayback webpage to IPFS.
 - [youtube2ipfs](https://github.com/dokterbob/youtube2ipfs) - Download videos from YouTube (and similar video platforms) and add them to IPFS.
+- [IPtorch Patent Search](https://iptorch.com/free-patent-search-connector) - Free full-text mechanical patent prior-art search across 7.2M US grants (1976+) and EP publications (Dec 1978+) via remote MCP (`https://iptorch.com/mcp/open`), [npm](https://www.npmjs.com/package/iptorch-mcp), [PyPI](https://pypi.org/project/iptorch-mcp/), and [Claude Directory](https://claude.ai/directory/connectors/iptorch-patent-search), with verbatim quotes and claim charts.
 
 ## Debugging Tools & Learning
 
